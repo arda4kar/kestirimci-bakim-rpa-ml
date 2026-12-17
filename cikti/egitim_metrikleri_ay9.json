@@ -1,0 +1,53 @@
+{
+  "M1_Kesme": {
+    "n_train": 2233,
+    "n_val": 559,
+    "sigma_diff": 0.04725310500151402,
+    "best_params": {
+      "max_depth": 4,
+      "min_samples_leaf": 20
+    },
+    "R2": 0.7312731739905773,
+    "MAE": 0.04388738530402008,
+    "RMSE": 0.06418675848604737,
+    "naive_MAE": 0.04246237820702087,
+    "cleaning": {
+      "nan": 40,
+      "outlier": 21
+    }
+  },
+  "M2_Pres": {
+    "n_train": 2233,
+    "n_val": 559,
+    "sigma_diff": 0.9903332148863183,
+    "best_params": {
+      "max_depth": 3,
+      "min_samples_leaf": 20
+    },
+    "R2": 0.7303320166609304,
+    "MAE": 1.0172794041825894,
+    "RMSE": 1.5278006642858908,
+    "naive_MAE": 0.8942591913439378,
+    "cleaning": {
+      "nan": 28,
+      "outlier": 18
+    }
+  },
+  "M3_Baski": {
+    "n_train": 2233,
+    "n_val": 559,
+    "sigma_diff": 0.9109423806117193,
+    "best_params": {
+      "max_depth": 4,
+      "min_samples_leaf": 20
+    },
+    "R2": 0.7686025292766695,
+    "MAE": 0.7883889829009914,
+    "RMSE": 1.2134738261355889,
+    "naive_MAE": 0.7867557295372631,
+    "cleaning": {
+      "nan": 45,
+      "outlier": 19
+    }
+  }
+}

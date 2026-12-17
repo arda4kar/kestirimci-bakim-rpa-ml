@@ -1,0 +1,12 @@
+﻿[simulator] 12672 olcum, 180 ariza bolumu uretildi
+[bot1] gecmis veri yuklendi: 6336 olcum (1-6. ay)
+[train:ilk] M1_Kesme: R2=0.699 MAE=0.043 RMSE=0.066 (naif MAE=0.044) {'max_depth': 3, 'min_samples_leaf': 10}
+[train:ilk] M2_Pres: R2=0.648 MAE=0.946 RMSE=1.539 (naif MAE=0.864) {'max_depth': 3, 'min_samples_leaf': 10}
+[train:ilk] M3_Baski: R2=0.725 MAE=0.780 RMSE=1.275 (naif MAE=0.813) {'max_depth': 6, 'min_samples_leaf': 20}
+[canli] 7. ay tamam, toplam e-posta: 15
+[canli] 8. ay tamam, toplam e-posta: 29
+[canli] 9. ay tamam, toplam e-posta: 41
+[canli] 10. ay tamam, toplam e-posta: 52
+[canli] 11. ay tamam, toplam e-posta: 61
+[canli] 12. ay tamam, toplam e-posta: 77
+[bitti] 141 sn

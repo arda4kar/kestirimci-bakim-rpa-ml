@@ -1,0 +1,17 @@
+From: sirpm-bot2@alpha-ambalaj.example
+To: bakim-ekibi@alpha-ambalaj.example
+Subject: [SIRPM UYARI] Kagit Kesme Makinesi - Titresim tahmini sinir disi
+Date: Thu, 11 Dec 2025 20:00:00 -0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Makine      : Kagit Kesme Makinesi (M1_Kesme)
+Sensor      : Titresim
+Tahmin      : 1.55 mm/s  (hedef saat: 2025-12-11 21:00)
+Ideal aralik: 1.0-1.3 mm/s
+Durum       : Titresim ust alarm esigi (1.5 mm/s) asildi
+Olasi neden : asiri asinma / eksen kacikligi
+
+Ariza gerceklesmeden onleyici bakim planlayiniz.
+Uyari tespit saati: 2025-12-11 20:00

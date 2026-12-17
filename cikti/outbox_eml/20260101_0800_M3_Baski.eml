@@ -1,0 +1,17 @@
+From: sirpm-bot2@alpha-ambalaj.example
+To: bakim-ekibi@alpha-ambalaj.example
+Subject: [SIRPM UYARI] Flekso Baski Makinesi - Sicaklik tahmini sinir disi
+Date: Thu, 01 Jan 2026 08:00:00 -0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Makine      : Flekso Baski Makinesi (M3_Baski)
+Sensor      : Sicaklik
+Tahmin      : 85.90 C  (hedef saat: 2026-01-01 09:00)
+Ideal aralik: 75.0-80.0 C
+Durum       : Sicaklik ust alarm esigi (85.0 C) asildi
+Olasi neden : sogutma sistemi arizasi / asiri isinma
+
+Ariza gerceklesmeden onleyici bakim planlayiniz.
+Uyari tespit saati: 2026-01-01 08:00

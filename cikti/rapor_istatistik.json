@@ -1,0 +1,84 @@
+{
+  "geri_bildirim": [
+    {
+      "machine_id": "M1_Kesme",
+      "feedback": "DOGRU_ALARM",
+      "n": 25
+    },
+    {
+      "machine_id": "M1_Kesme",
+      "feedback": "DOGRU_NORMAL",
+      "n": 1943
+    },
+    {
+      "machine_id": "M1_Kesme",
+      "feedback": "KACIRILAN",
+      "n": 94
+    },
+    {
+      "machine_id": "M1_Kesme",
+      "feedback": "YANLIS_ALARM",
+      "n": 13
+    },
+    {
+      "machine_id": "M2_Pres",
+      "feedback": "DOGRU_ALARM",
+      "n": 33
+    },
+    {
+      "machine_id": "M2_Pres",
+      "feedback": "DOGRU_NORMAL",
+      "n": 1954
+    },
+    {
+      "machine_id": "M2_Pres",
+      "feedback": "KACIRILAN",
+      "n": 82
+    },
+    {
+      "machine_id": "M2_Pres",
+      "feedback": "YANLIS_ALARM",
+      "n": 19
+    },
+    {
+      "machine_id": "M3_Baski",
+      "feedback": "DOGRU_ALARM",
+      "n": 46
+    },
+    {
+      "machine_id": "M3_Baski",
+      "feedback": "DOGRU_NORMAL",
+      "n": 1950
+    },
+    {
+      "machine_id": "M3_Baski",
+      "feedback": "KACIRILAN",
+      "n": 61
+    },
+    {
+      "machine_id": "M3_Baski",
+      "feedback": "YANLIS_ALARM",
+      "n": 30
+    }
+  ],
+  "email_makine": [
+    {
+      "machine_id": "M1_Kesme",
+      "n": 21
+    },
+    {
+      "machine_id": "M2_Pres",
+      "n": 25
+    },
+    {
+      "machine_id": "M3_Baski",
+      "n": 31
+    }
+  ],
+  "geri_bildirim_toplam": {
+    "DOGRU_ALARM": 104,
+    "DOGRU_NORMAL": 5847,
+    "KACIRILAN": 237,
+    "YANLIS_ALARM": 62
+  }
+}

@@ -1,0 +1,17 @@
+From: sirpm-bot2@alpha-ambalaj.example
+To: bakim-ekibi@alpha-ambalaj.example
+Subject: [SIRPM UYARI] Hidrolik Pres - Basinc tahmini sinir disi
+Date: Fri, 05 Dec 2025 14:00:00 -0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Makine      : Hidrolik Pres (M2_Pres)
+Sensor      : Basinc
+Tahmin      : 156.80 bar  (hedef saat: 2025-12-05 15:00)
+Ideal aralik: 145.0-150.0 bar
+Durum       : Basinc ust alarm esigi (155.0 bar) asildi
+Olasi neden : hat tikanikligi / kontrol sistemi arizasi
+
+Ariza gerceklesmeden onleyici bakim planlayiniz.
+Uyari tespit saati: 2025-12-05 14:00

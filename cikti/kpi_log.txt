@@ -1,0 +1,46 @@
+﻿{
+  "canli_ay": 6,
+  "ariza_bolumu": 90,
+  "onlenen": 61,
+  "email_sayisi": 77,
+  "dogru_email": 76,
+  "yanlis_email": 1,
+  "yakalama_orani_recall": 0.6777777777777777,
+  "kesinlik_precision": 0.987012987012987,
+  "F1": 0.8036751321834098,
+  "ort_onceden_uyari_ML_saat": 3.3278688524590163,
+  "ort_onceden_uyari_gozlem_saat": 2.688888888888889,
+  "once": {
+    "ariza_ay": 15.0,
+    "MTBF": 23.466666666666665,
+    "MTTR": 12.0,
+    "plansiz_durus_saat": 180.0,
+    "tamir_maliyeti": 37500.0,
+    "durus_maliyeti": 3499.9999999999995,
+    "toplam_maliyet": 41000.0
+  },
+  "sonra": {
+    "ariza_ay": 4.833333333333334,
+    "MTBF": 72.82758620689654,
+    "MTTR": 6.577777777777778,
+    "plansiz_durus_saat": 58.00000000000001,
+    "planli_mudahale_saat": 40.666666666666664,
+    "tamir_maliyeti": 24283.333333333336,
+    "durus_maliyeti": 1127.7777777777778,
+    "toplam_maliyet": 25411.111111111113
+  },
+  "makine_bazli": {
+    "M1_Kesme": {
+      "ariza": 30,
+      "onlenen": 18
+    },
+    "M2_Pres": {
+      "ariza": 30,
+      "onlenen": 19
+    },
+    "M3_Baski": {
+      "ariza": 30,
+      "onlenen": 24
+    }
+  }
+}
